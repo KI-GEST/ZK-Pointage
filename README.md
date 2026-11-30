@@ -1,6 +1,6 @@
 ﻿# ZK Pointage — KI-GEST
 
-[![Version](https://img.shields.io/badge/version-1.9.4-FF4055)](https://github.com/KI-GEST/ZK-Pointage/releases)
+[![Version](https://img.shields.io/badge/version-1.9.5-FF4055)](https://github.com/KI-GEST/ZK-Pointage/releases)
 [![.NET](https://img.shields.io/badge/.NET-8.0-512BD4)](https://dotnet.microsoft.com/)
 [![Licence](https://img.shields.io/badge/license-Propriétaire-gray)](#licence)
 [![SQL Server / Access](https://img.shields.io/badge/SQL%20Server%20%2F%20Access-A80000)](https://www.microsoft.com/sql-server)
@@ -96,6 +96,8 @@ Depuis la **v1.9.3**, la page **Paramètres → Base** contient aussi deux bouto
 La cible est **vidée puis remplacée entièrement** (opération irréversible), dans une transaction, en conservant les identifiants et les relations. Les champs chiffrés (CIN) sont copiés sans déchiffrement. Le schéma SQL existant n'est jamais modifié : la base SQL cible doit déjà être initialisée. Après une conversion réussie, la configuration est enregistrée automatiquement et un redémarrage est nécessaire.
 
 Depuis la **v1.9.4**, la page **Pointages** affiche correctement les pointages même lorsque plusieurs employés partagent le même numéro de badge (ancien doublon de fiche, badge réutilisé). Auparavant, le filtre s'arrêtait avec `An item with the same key has already been added` (clé `4141`, par exemple) et la liste restait vide. Le calcul des retards n'est pas modifié.
+
+Depuis la **v1.9.5**, les listes déroulantes (`ComboBox`) du **thème sombre** utilisent un modèle sombre complet : fond et liste déroulante sombres, texte clair, bordure arrondie, focus en couleur de marque et flèche d'ouverture. Le thème clair et les données ne sont pas modifiés.
 
 Depuis la **v1.8.7**, si les identifiants SQL ne fonctionnent plus (mot de passe changé, compte verrouillé), l'application réessaie automatiquement avec l'**authentification Windows intégrée** sur le même serveur et la même base, sans réécrire `KIGest.json` : les deux modes restent disponibles.
 
