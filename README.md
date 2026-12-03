@@ -1,6 +1,6 @@
 ﻿# ZK Pointage — KI-GEST
 
-[![Version](https://img.shields.io/badge/version-1.9.5-FF4055)](https://github.com/KI-GEST/ZK-Pointage/releases)
+[![Version](https://img.shields.io/badge/version-1.9.6-FF4055)](https://github.com/KI-GEST/ZK-Pointage/releases)
 [![.NET](https://img.shields.io/badge/.NET-8.0-512BD4)](https://dotnet.microsoft.com/)
 [![Licence](https://img.shields.io/badge/license-Propriétaire-gray)](#licence)
 [![SQL Server / Access](https://img.shields.io/badge/SQL%20Server%20%2F%20Access-A80000)](https://www.microsoft.com/sql-server)
@@ -98,6 +98,8 @@ La cible est **vidée puis remplacée entièrement** (opération irréversible),
 Depuis la **v1.9.4**, la page **Pointages** affiche correctement les pointages même lorsque plusieurs employés partagent le même numéro de badge (ancien doublon de fiche, badge réutilisé). Auparavant, le filtre s'arrêtait avec `An item with the same key has already been added` (clé `4141`, par exemple) et la liste restait vide. Le calcul des retards n'est pas modifié.
 
 Depuis la **v1.9.5**, les listes déroulantes (`ComboBox`) du **thème sombre** utilisent un modèle sombre complet : fond et liste déroulante sombres, texte clair, bordure arrondie, focus en couleur de marque et flèche d'ouverture. Le thème clair et les données ne sont pas modifiés.
+
+Depuis la **v1.9.6**, l'import d'employés depuis une pointeuse ne crée plus de doublon de **matricule**, même lorsque la même fiche est lue sur plusieurs pointeuses. Un matricule déjà présent est signalé dans l'aperçu et ignoré lors de l'import ; la fiche existante et ses pointages ne sont pas déplacés. Le même numéro de badge reste autorisé sur deux pointeuses si les matricules sont différents. Le schéma de base et le calcul des retards ne sont pas modifiés.
 
 Depuis la **v1.8.7**, si les identifiants SQL ne fonctionnent plus (mot de passe changé, compte verrouillé), l'application réessaie automatiquement avec l'**authentification Windows intégrée** sur le même serveur et la même base, sans réécrire `KIGest.json` : les deux modes restent disponibles.
 
